@@ -1,0 +1,26 @@
+============================================================
+HATE SPEECH DETECTION - PROJECT RESULTS
+============================================================
+
+Dataset Size: 400 samples
+Training Samples: 320
+Testing Samples: 80
+
+Model Performance:
+----------------------------------------
+Logistic Regression: 1.0000
+Naive Bayes: 1.0000
+
+Best Model: Logistic Regression
+Best Accuracy: 1.0000
+
+Classification Report:
+----------------------------------------
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00        40
+ Hate Speech       1.00      1.00      1.00        40
+
+    accuracy                           1.00        80
+   macro avg       1.00      1.00      1.00        80
+weighted avg       1.00      1.00      1.00        80
